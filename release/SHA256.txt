@@ -1,0 +1,2 @@
+4dbf47441ee49a8423aa94c43b0fb4486c17f227fee57c4df11424cf588354ad  release/index.html
+0e19711e8d2a06bfb174ce708b3c26c119054945fac1fc5984b29e650f1d952c  release/deepseek-v4-1-flash-deepseek-harness-2.0.0.wasm
